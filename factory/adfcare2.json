@@ -1,0 +1,16 @@
+{
+	"name": "adfcare2",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6e64105b-e982-46b2-b87e-b5517c5b7abe",
+		"tenantId": "dc411558-a727-45ce-8748-6eae5c102252"
+	}
+}
